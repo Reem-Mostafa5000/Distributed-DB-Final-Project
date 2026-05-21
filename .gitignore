@@ -1,0 +1,9 @@
+*.db
+*.db-shm
+*.db-wal
+*.exe
+__pycache__/
+*.pyc
+node_modules/
+.gocache/
+.gomodcache/

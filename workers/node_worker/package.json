@@ -1,0 +1,13 @@
+{
+  "name": "distributed-db-node-worker",
+  "version": "1.0.0",
+  "description": "Simple Node.js worker for the distributed database demo",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
